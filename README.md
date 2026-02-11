@@ -18,7 +18,7 @@ A lightweight desktop app for controlling [Elgato Key Lights](https://www.elgato
 Requires **Python 3.10+** and **Tkinter** (included with most Python installations).
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/elgato-key-light-control.git
+git clone https://github.com/LoekvanKooten/elgato-key-light-control.git
 cd elgato-key-light-control
 python -m venv .venv
 source .venv/bin/activate  # On Windows: .venv\Scripts\activate
