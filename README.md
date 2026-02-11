@@ -75,4 +75,4 @@ Tested on Linux. Should work on macOS and Windows (Tkinter and Bleak are cross-p
 
 ## License
 
-[MIT](LICENSE)
+[GPL-3.0](LICENSE)
